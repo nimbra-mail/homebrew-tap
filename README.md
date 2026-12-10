@@ -33,13 +33,11 @@
 ## Install
 
 ```sh
-brew trust --cask nimbra-mail/tap/nimbra
 brew install --cask nimbra-mail/tap/nimbra
 ```
 
-Homebrew 7 and later load casks from taps other than its own only once you trust them, which the first line does
-for Nimbra's cask alone. The second adds the tap, checks the download against its checksum, and puts `Nimbra.app`
-in your Applications folder. On an older Homebrew, the second line is all you need.
+That's all: Homebrew adds the tap, trusts Nimbra's cask (named in full, so you chose it), checks the download
+against its checksum, and puts `Nimbra.app` in your Applications folder.
 
 Nimbra needs a Mac with Apple silicon and macOS 13 Ventura or later.
 
