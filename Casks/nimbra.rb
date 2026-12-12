@@ -1,6 +1,6 @@
 cask "nimbra" do
-  version "0.1.55"
-  sha256 "dbe929b14eda2d7b9e4cad3a51ffbfcd72d5234a0ed5380bdfa819005ee34214"
+  version "0.1.56"
+  sha256 "a83b5f32bcca6026d1729c7d838c7193c11f380928be51ef0b9f1cf9cf0cc132"
 
   url "https://github.com/nimbra-mail/desktop/releases/download/v#{version}/Nimbra-#{version}.dmg"
   name "Nimbra"
@@ -14,7 +14,7 @@ cask "nimbra" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :ventura
+  depends_on macos: ">= :monterey"
 
   app "Nimbra.app"
 
