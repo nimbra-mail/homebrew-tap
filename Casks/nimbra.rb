@@ -1,6 +1,6 @@
 cask "nimbra" do
-  version "0.1.65"
-  sha256 "6938683e99702ac1e57faa6300869f6e512ee4a7f935e2a6bb26e86e34bb586f"
+  version "0.1.66"
+  sha256 "c85625fd93c7d9448a2a4aec79bd0b4de434e72e6889c2291219f6bdb09dab06"
 
   url "https://github.com/nimbra-mail/desktop/releases/download/v#{version}/Nimbra-#{version}.dmg"
   name "Nimbra"
